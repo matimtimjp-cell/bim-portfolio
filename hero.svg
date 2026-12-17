@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e0e5e8"/><stop offset="1" stop-color="#b0bec6"/></linearGradient>
+    <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#71818c"/><stop offset="1" stop-color="#354652"/></linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#sky)"/>
+  <path d="M0 760L900 700V900H0Z" fill="#a2afb6"/>
+  <g fill="url(#glass)" stroke="#e0e5e8" stroke-width="3">
+    <path d="M80 670V180h220v490Z"/><path d="M300 670V300h260v370Z"/><path d="M560 670V110h250v560Z"/>
+  </g>
+  <g fill="#b9c5cb" opacity=".85">
+    <path d="M105 215h170v78H105zM105 310h170v78H105zM105 405h170v78H105zM105 500h170v78H105z"/>
+    <path d="M325 335h210v85H325zM325 440h210v85H325zM325 545h210v85H325z"/>
+    <path d="M585 145h200v95H585zM585 260h200v95H585zM585 375h200v95H585zM585 490h200v95H585z"/>
+  </g>
+  <g stroke="#2b3943" stroke-width="5" opacity=".75">
+    <path d="M80 670L300 300M300 670L560 110M560 670L810 110"/>
+  </g>
+</svg>
