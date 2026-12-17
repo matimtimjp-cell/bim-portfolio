@@ -8,8 +8,8 @@ Update `index.html` with your name, bio, project details, contact email, and soc
 
 ## GitHub Pages
 
-This site is configured to publish from the `main` branch and repository root. Once Pages finishes deploying, it will be available at:
+In the repository, open **Settings → Pages**, select **Deploy from a branch**, then choose the `main` branch and `/ (root)` folder. Save to publish the site at:
 
 `https://matimtimjp-cell.github.io/bim-portfolio/`
 
-Changes pushed to `main` will be published automatically.
+Changes pushed to `main` will be published automatically after Pages is enabled.
