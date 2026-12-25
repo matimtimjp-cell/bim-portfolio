@@ -1,0 +1,76 @@
+JOHN PAUL B. MATIMTIM
+
+Licensed Architect | Project Lead | BIM Specialist (Architectural and Interior)
+
+Philippines
+johnpaultims@gmail.com
+
+PROFESSIONAL SUMMARY
+
+PRC-Licensed Architect and BIM Specialist with 5+ years of experience leading full-lifecycle architectural and interior BIM delivery, from Concept Design through Construction Documentation (CD), across high-rise residential, hospitality, and commercial developments. Progressed from senior BIM modeling to dual Project Lead and BIM Specialist roles.
+
+Expertise in Autodesk Revit, linked-model coordination, BIM Execution Plan (BEP) implementation, QA/QC, Power BI reporting, Scan-to-BIM with Autodesk ReCap Pro, and workflow automation with Dynamo, IronPython, CPython, and AI. Delivers models and drawing packages at LOD 100-400.
+
+SKILLS
+
+BIM Software: Autodesk Revit, Autodesk Construction Cloud (ACC), BIM 360, Autodesk ReCap Pro, AutoCAD, Archicad
+
+Visualization and Graphics: Lumion, V-Ray, D5 Render, Adobe Photoshop, Adobe InDesign
+
+Automation and Reporting: Dynamo, IronPython, CPython, AI-assisted workflow automation, Power BI, model quality dashboards, Revit process automation, sheet-generation and naming workflows, family-renaming workflows, publishing support workflows
+
+BIM Management: BIM Execution Plan (BEP), TIDP development and tracking, QA/QC, model health audits, linked-model coordination, Revit family library management, naming conventions, model information organization, Scan-to-BIM, point cloud integration, LOD 100-400
+
+Architectural Production: Construction Documents (CD), Concept Design, Revit sheets and views, view templates, annotations and tags, detailing, finish plans, interior elevations, reflected ceiling plans (RCP), joinery details, PDF and DWG publishing
+
+PROFESSIONAL EXPERIENCE
+
+Project Lead and BIM Specialist (Architectural and Interior)
+AITI-AIDEA Integrated Technology Inc., Philippines | 2024-2026
+
+- Directed full-lifecycle architectural and interior BIM delivery from Concept Design through Construction Documentation (CD).
+- Delegated worksets and led QA/QC reviews.
+- Enforced BEP standards, TIDP tracking, and naming protocols across LOD 100-400 models.
+- Built structured QA/QC checklists and Power BI quality dashboards.
+- Engineered Dynamo, IronPython, CPython, and AI-assisted scripts for Revit documentation and publishing workflows.
+- Standardized Revit family libraries and coordinated multi-discipline linked models in ACC and BIM 360.
+- Oversaw Scan-to-BIM point cloud integration in ReCap Pro.
+- Published and controlled PDF, DWG, and Revit deliverables.
+
+BIM Architect / BIM Modeler Level 3
+AITI-AIDEA Integrated Technology Inc., Philippines | 2022-2023
+
+- Built and maintained LOD 100-400 architectural and interior Revit models and complete CD sets.
+- Produced finish plans, interior elevations, RCPs, joinery details, views, sheets, view templates, annotations, and tags.
+- Developed lightweight parametric Revit families and maintained project model structures.
+- Supported residential Scan-to-BIM processing using Autodesk ReCap Pro.
+
+Junior Architect / CAD Operator and Designer
+NAVIA8 Design + Construction, Philippines | 2021-2022
+
+- Produced architectural layouts, elevations, sections, residential CD packages, and visual presentations using AutoCAD, Adobe Photoshop, and Adobe InDesign.
+
+SELECTED PROJECTS
+
+- Al Maryah Branded Residences, Al Maryah Island, Abu Dhabi, UAE: high-rise residential.
+- Atelis at D3, Dubai, UAE: high-rise residential.
+- The Chedi Wadi Safar Hotel, Diriyah, Saudi Arabia: resort hotel.
+- Diriyah II - Boulevard Southeast, Al Diriyah, Saudi Arabia: high-rise residential.
+- Qiddiya SCC Headquarters, Saudi Arabia: commercial.
+- Residential Scan-to-BIM Projects, California, Maryland, and Washington, USA.
+- Standard at Town Centre, Baton Rouge, USA.
+- Monterrazas de Cebu, Philippines.
+- BDO Corporate Center, Philippines.
+- ADB Headquarters, Philippines.
+- The Markets Belconnen, Australia.
+- Dubai Municipality Scan-to-BIM, UAE.
+- DTU Tunnel, Europe.
+
+EDUCATION
+
+Bachelor of Science in Architecture
+Don Honorio Ventura State University, Philippines | 2014-2020
+
+LICENSE
+
+Licensed Architect, Professional Regulation Commission (PRC), Philippines

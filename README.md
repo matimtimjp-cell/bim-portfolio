@@ -1,10 +1,10 @@
-# BIM Portfolio
+# John Paul B. Matimtim — BIM Portfolio
 
-A responsive static BIM portfolio website. It uses plain HTML, CSS, JavaScript, and local SVG artwork; no build step is required.
+A responsive static BIM portfolio for John Paul B. Matimtim, PRC-Licensed Architect and BIM Specialist. The site uses plain HTML, CSS, JavaScript, and local SVG artwork; no build step is required.
 
-## Personalize before sharing
+## Content
 
-Update `index.html` with your name, bio, project details, contact email, and social links. Replace the sample project artwork with images you have permission to publish. The current brand name, project names, locations, experience statistics, and project claims are template content—review and replace them with accurate information before using the site as your official portfolio.
+The portfolio uses the professional summary and project information supplied in the CV. LinkedIn and direct phone details remain to be added once the final URLs and contact number are available. Replace the current template SVG artwork with project images you have permission to publish before sharing the portfolio publicly.
 
 ## GitHub Pages
 
