@@ -4,7 +4,7 @@ A responsive static BIM portfolio for John Paul B. Matimtim, PRC-Licensed Archit
 
 ## Content
 
-The portfolio uses the professional summary and project information supplied in the CV. LinkedIn and direct phone details remain to be added once the final URLs and contact number are available. Replace the current template SVG artwork with project images you have permission to publish before sharing the portfolio publicly.
+The portfolio uses the professional summary and project information supplied in the CV, and includes a Scan-to-BIM comparison using the supplied Revit model and point-cloud overlay screenshots. LinkedIn and direct phone details remain to be added once the final URLs and contact number are available. Replace the remaining template SVG artwork with project images you have permission to publish before sharing the portfolio publicly.
 
 ## GitHub Pages
 
