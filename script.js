@@ -14,6 +14,7 @@ navLinks.addEventListener("click", () => {
 
 const filterButtons = document.querySelectorAll("[data-filter]");
 const projects = document.querySelectorAll(".project");
+const projectGroupHeadings = document.querySelectorAll("[data-filter-group]");
 
 filterButtons.forEach((button) => {
   button.addEventListener("click", () => {
@@ -23,6 +24,9 @@ filterButtons.forEach((button) => {
 
     projects.forEach((project) => {
       project.classList.toggle("hidden", filter !== "all" && project.dataset.category !== filter);
+    });
+    projectGroupHeadings.forEach((heading) => {
+      heading.classList.toggle("hidden", filter !== "all" && heading.dataset.filterGroup !== filter);
     });
   });
 });

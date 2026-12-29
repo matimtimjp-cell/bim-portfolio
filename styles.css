@@ -84,6 +84,11 @@ button { font: inherit; }
 .project-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 18px; }
 .project { min-width: 0; transition: opacity .25s, transform .25s; }
 .project.hidden { display: none; }
+.project-group-heading { grid-column: 1 / -1; margin-top: 30px; padding: 28px 0 2px; border-top: 1px solid var(--line); }
+.project-group-heading .eyebrow { margin-bottom: 14px; }
+.project-group-heading h3 { margin: 0 0 8px; font: 500 clamp(28px, 3vw, 40px) "Manrope", sans-serif; letter-spacing: -.045em; }
+.project-group-heading > p:last-child { margin: 0; color: #747b76; font-size: 14px; }
+.project-group-heading.hidden { display: none; }
 .project-image { position: relative; overflow: hidden; aspect-ratio: 1 / 1.08; background: #ddd; }
 .project-large .project-image { aspect-ratio: 1.35 / 1.08; }
 .project-image img { height: 100%; object-fit: cover; filter: saturate(.65); transition: transform .6s ease, filter .4s ease; }
@@ -99,6 +104,9 @@ button { font: inherit; }
 .project-meta h3 { margin: 0 0 6px; font: 500 20px "Manrope", sans-serif; }
 .project-meta p { margin: 0; color: #747b76; font-size: 12px; }
 .project-arrow { width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; }
+.project-tasks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; margin: 18px 0 0; padding: 0; list-style: none; color: #59615d; font-size: 12px; line-height: 1.45; }
+.project-tasks li { position: relative; border-top: 1px solid var(--line); padding: 9px 0 0 14px; }
+.project-tasks li::before { content: ""; position: absolute; left: 0; top: 15px; width: 5px; height: 5px; border-radius: 50%; background: #718696; }
 
 .profile { background: var(--ink); color: var(--white); min-height: 620px; display: grid; grid-template-columns: 43% 57%; padding: 105px 5.5vw; }
 .eyebrow.light { color: #bdcbd3; }
@@ -159,6 +167,8 @@ footer div { display: flex; justify-content: flex-end; gap: 24px; }
   .filters button { white-space: nowrap; }
   .project-grid { grid-template-columns: 1fr; }
   .project-large { grid-column: auto; }
+  .project-group-heading { grid-column: auto; margin-top: 18px; }
+  .project-tasks { grid-template-columns: 1fr; }
   .project-large .project-image, .project-image { aspect-ratio: 1 / 1; }
   .profile { display: block; padding: 75px 20px; }
   .profile h2 { font-size: 50px; }
