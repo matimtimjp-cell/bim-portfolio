@@ -26,7 +26,8 @@ filterButtons.forEach((button) => {
       project.classList.toggle("hidden", filter !== "all" && project.dataset.category !== filter);
     });
     projectGroupHeadings.forEach((heading) => {
-      heading.classList.toggle("hidden", filter !== "all" && heading.dataset.filterGroup !== filter);
+      const categories = heading.dataset.filterGroup.split(/\s+/);
+      heading.classList.toggle("hidden", filter !== "all" && !categories.includes(filter));
     });
   });
 });

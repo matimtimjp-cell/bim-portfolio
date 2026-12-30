@@ -89,6 +89,11 @@ button { font: inherit; }
 .project-group-heading h3 { margin: 0 0 8px; font: 500 clamp(28px, 3vw, 40px) "Manrope", sans-serif; letter-spacing: -.045em; }
 .project-group-heading > p:last-child { margin: 0; color: #747b76; font-size: 14px; }
 .project-group-heading.hidden { display: none; }
+.navi8-heading { margin-top: 70px; }
+.navi8-project .project-image img { filter: none; }
+.project-deck-link { display: inline-flex; align-items: center; justify-content: space-between; gap: 18px; width: 100%; margin-top: 14px; padding: 11px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); text-transform: uppercase; letter-spacing: .08em; font-size: 10px; font-weight: 600; }
+.project-deck-link span { font-size: 16px; }
+.project-deck-link:hover { color: #718696; }
 .project-image { position: relative; overflow: hidden; aspect-ratio: 1 / 1.08; background: #ddd; }
 .project-large .project-image { aspect-ratio: 1.35 / 1.08; }
 .project-image img { height: 100%; object-fit: cover; filter: saturate(.65); transition: transform .6s ease, filter .4s ease; }
@@ -168,6 +173,7 @@ footer div { display: flex; justify-content: flex-end; gap: 24px; }
   .project-grid { grid-template-columns: 1fr; }
   .project-large { grid-column: auto; }
   .project-group-heading { grid-column: auto; margin-top: 18px; }
+  .navi8-heading { margin-top: 48px; }
   .project-tasks { grid-template-columns: 1fr; }
   .project-large .project-image, .project-image { aspect-ratio: 1 / 1; }
   .profile { display: block; padding: 75px 20px; }

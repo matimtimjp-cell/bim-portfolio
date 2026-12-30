@@ -4,7 +4,7 @@ A responsive static BIM portfolio for John Paul B. Matimtim, PRC-Licensed Archit
 
 ## Content
 
-The portfolio uses the professional summary and project information supplied in the CV, and includes commercial Revit and residential Archicad Scan-to-BIM examples using the supplied model and point-cloud screenshots. Scan-to-BIM assets are grouped by category under `projects/point-cloud/`; see that folder's README for the structure. Residential samples are numbered because project names and locations were not provided. LinkedIn and direct phone details remain to be added once the final URLs and contact number are available. Replace the remaining template SVG artwork with project images you have permission to publish before sharing the portfolio publicly.
+The portfolio uses the professional summary and project information supplied in the CV. It includes Scan-to-BIM examples and NAVI8 residence/resort samples; project assets and source presentations are organized under `projects/`. The residence projects retain neutral letter labels where the source decks did not provide a project name. LinkedIn and direct phone details remain to be added once the final URLs and contact number are available. Replace the remaining template SVG artwork with project images you have permission to publish before sharing the portfolio publicly.
 
 ## GitHub Pages
 
